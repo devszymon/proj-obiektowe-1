@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/Rosliny/GatunkiRoslin.cpp">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/Rosliny/GatunkiRoslin.cpp" />
+              <option name="updatedContent" value="// deprecated, implementations moved to individual .cpp files&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/Rosliny/GatunkiRoslin.h">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/Rosliny/GatunkiRoslin.h" />
+              <option name="originalContent" value="&#10;" />
+              <option name="updatedContent" value="#pragma once&#10;&#10;#include &quot;Trawa.h&quot;&#10;#include &quot;Mlecz.h&quot;&#10;#include &quot;Guarana.h&quot;&#10;#include &quot;WilczeJagody.h&quot;&#10;#include &quot;BarszczSosnowskiego.h&quot;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/Rosliny/Trawa.cpp">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/Rosliny/Trawa.cpp" />
+              <option name="updatedContent" value="#include &quot;Trawa.h&quot;&#10;#include &quot;../Core/Swiat.h&quot;&#10;&#10;Trawa::Trawa(int x, int y, Swiat* s) : Roslina(0, x, y, s) {}&#10;Organizm* Trawa::stworzPotomka(int nx, int ny) { return new Trawa(nx, ny, swiat); }&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/Zwierzeta/GatunkiZwierzat.cpp">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/Zwierzeta/GatunkiZwierzat.cpp" />
+              <option name="updatedContent" value="// deprecated, implementations moved to individual .cpp files&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/Zwierzeta/Zolw.cpp">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/Zwierzeta/Zolw.cpp" />
+              <option name="originalContent" value="#include &quot;Zolw.h&quot;&#10;#include &quot;../Core/Swiat.h&quot;&#10;#include &lt;cstdlib&gt;&#10;&#10;Zolw::Zolw(int x, int y, Swiat* s) : Zwierze(2, 1, x, y, s) {}&#10;Organizm* Zolw::stworzPotomka(int nx, int ny) { return new Zolw(nx, ny, swiat); }&#10;void Zolw::akcja() {&#10;    if(rand() % 100 &gt;= 75) Zwierze::akcja(); // 75% ze stoi&#10;}&#10;bool Zolw::czyOdbilAtak(Organizm* atakujacy) {&#10;    // odpiera atak&#10;    return atakujacy-&gt;getSila() &lt; 5;&#10;}&#10;" />
+              <option name="updatedContent" value="#include &quot;Zolw.h&quot;&#10;#include &quot;../Core/Swiat.h&quot;&#10;#include &lt;cstdlib&gt;&#10;&#10;Zolw::Zolw(int x, int y, Swiat* s) : Zwierze(2, 1, x, y, s) {}&#10;Organizm* Zolw::stworzPotomka(int nx, int ny) { return new Zolw(nx, ny, swiat); }&#10;void Zolw::akcja() {&#10;    if(rand() % 100 &gt;= 75) Zwierze::akcja(); // 75% ze stoi&#10;}&#10;bool Zolw::czyOdbilAtak(Organizm* atakujacy) {&#10;    // odpiera atak&#10;    return atakujacy-&gt;getSila() &lt; 5;&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
